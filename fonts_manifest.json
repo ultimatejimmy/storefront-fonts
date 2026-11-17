@@ -490,20 +490,6 @@
     "seed_dir": "IM Fell English"
   },
   {
-    "id": 900136,
-    "name": "Cormorant Garamond",
-    "font_family": "Cormorant Garamond",
-    "font_file": "CormorantGaramond-Regular.ttf",
-    "author": "Christian Thalmann",
-    "owner": "google",
-    "description": "High-contrast literary display serif with sweeping italics for ornate chapter titles.",
-    "category": "Display",
-    "license": "SIL Open Font License",
-    "license_url": "https://openfontlicense.org",
-    "source_url": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
-    "seed_dir": "Cormorant Garamond"
-  },
-  {
     "id": 900137,
     "name": "Cinzel",
     "font_family": "Cinzel",
@@ -602,20 +588,6 @@
     "seed_dir": "Almendra"
   },
   {
-    "id": 900144,
-    "name": "Almendra Display",
-    "font_family": "Almendra Display",
-    "font_file": "AlmendraDisplay-Regular.ttf",
-    "author": "Ana Sanfilippo",
-    "owner": "google",
-    "description": "Ornate calligraphic display companion to Almendra with dramatic spellbook flourishes.",
-    "category": "Display",
-    "license": "SIL Open Font License",
-    "license_url": "https://openfontlicense.org",
-    "source_url": "https://github.com/google/fonts/tree/main/ofl/almendradisplay",
-    "seed_dir": "Almendra Display"
-  },
-  {
     "id": 900145,
     "name": "Eagle Lake",
     "font_family": "Eagle Lake",
@@ -698,5 +670,89 @@
     "license_url": "https://openfontlicense.org",
     "source_url": "https://gitlab.com/velvetyne/avara",
     "seed_dir": "Avara"
+  },
+  {
+    "id": 900151,
+    "name": "Pirata One",
+    "font_family": "Pirata One",
+    "font_file": "PirataOne-Regular.ttf",
+    "author": "Rodrigo Fuenzalida & Nicolas Massi",
+    "owner": "google",
+    "description": "Condensed gothic blackletter display typeface tailored for pirate headers, tavern signs, and adventure titles.",
+    "category": "Display",
+    "license": "SIL Open Font License",
+    "license_url": "https://openfontlicense.org",
+    "source_url": "https://github.com/google/fonts/tree/main/ofl/pirataone",
+    "seed_dir": "Pirata One"
+  },
+  {
+    "id": 900152,
+    "name": "Trade Winds",
+    "font_family": "Trade Winds",
+    "font_file": "TradeWinds-Regular.ttf",
+    "author": "Squid & Sideshow",
+    "owner": "google",
+    "description": "Weathered, angled nautical signage display font with classic Port Royal & ship-banner energy.",
+    "category": "Display",
+    "license": "SIL Open Font License",
+    "license_url": "https://openfontlicense.org",
+    "source_url": "https://github.com/google/fonts/tree/main/ofl/tradewinds",
+    "seed_dir": "Trade Winds"
+  },
+  {
+    "id": 900153,
+    "name": "Grenze Gotisch",
+    "font_family": "Grenze Gotisch",
+    "font_file": "GrenzeGotisch-Regular.ttf",
+    "author": "Renata Poljak & Rodrigo Fuenzalida",
+    "owner": "google",
+    "description": "Rugged hybrid blackletter/roman display typeface with sharp carved edges and strong UI readability.",
+    "category": "Display",
+    "license": "SIL Open Font License",
+    "license_url": "https://openfontlicense.org",
+    "source_url": "https://github.com/google/fonts/tree/main/ofl/grenzegotisch",
+    "seed_dir": "Grenze Gotisch"
+  },
+  {
+    "id": 900154,
+    "name": "Jolly Lodger",
+    "font_family": "Jolly Lodger",
+    "font_file": "JollyLodger-Regular.ttf",
+    "author": "Stuart Sandler",
+    "owner": "google",
+    "description": "Playful, irregular bone-like pirate display lettering suited for swashbuckling headers and themes.",
+    "category": "Display",
+    "license": "SIL Open Font License",
+    "license_url": "https://openfontlicense.org",
+    "source_url": "https://github.com/google/fonts/tree/main/ofl/jollylodger",
+    "seed_dir": "Jolly Lodger"
+  },
+  {
+    "id": 900155,
+    "name": "Seaweed Script",
+    "font_family": "Seaweed Script",
+    "font_file": "SeaweedScript-Regular.ttf",
+    "author": "Soytutype Fonts",
+    "owner": "google",
+    "description": "Flowing maritime brush script for captain logs, treasure-map callouts, and nautical titles.",
+    "category": "Display",
+    "license": "SIL Open Font License",
+    "license_url": "https://openfontlicense.org",
+    "source_url": "https://github.com/google/fonts/tree/main/ofl/seaweedscript",
+    "seed_dir": "Seaweed Script"
+  },
+  {
+    "id": 900156,
+    "name": "The Nautigal",
+    "font_family": "The Nautigal",
+    "font_file": "TheNautigal-Regular.ttf",
+    "author": "Robert Leuschke",
+    "owner": "google",
+    "description": "Graceful, sweeping maritime calligraphy inspired by vintage sea correspondence and coastal charts.",
+    "category": "Display",
+    "license": "SIL Open Font License",
+    "license_url": "https://openfontlicense.org",
+    "source_url": "https://github.com/google/fonts/tree/main/ofl/thenautigal",
+    "seed_dir": "The Nautigal"
   }
 ]
