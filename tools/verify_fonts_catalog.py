@@ -14,6 +14,7 @@ import os
 import sys
 import json
 import zipfile
+import hashlib
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JSON_FILE = os.path.join(REPO_ROOT, "fonts.json")
@@ -64,6 +65,7 @@ def main():
         fail(f"Font count mismatch: {len(fonts)} in fonts.json vs {len(lite_fonts)} in fonts.lite.json")
 
     print(f"Checking {len(fonts)} fonts...")
+    lite_digests = {f.get("id"): f.get("digest") for f in lite_fonts}
 
     with zipfile.ZipFile(BUNDLE_ZIP, "r") as bzf:
         bundle_namelist = set(bzf.namelist())
@@ -91,6 +93,11 @@ def main():
                 fail(f"Package '{pkg_zip}' contains no font files!")
             if not has_lic:
                 fail(f"Package '{pkg_zip}' is missing license/OFL file!")
+        # The plugin checks downloads against this hash.
+        with open(pkg_zip, "rb") as pf:
+            actual = "sha256:" + hashlib.sha256(pf.read()).hexdigest()
+        if lite_digests.get(font_id) != actual:
+            fail(f"fonts.lite.json digest for '{name}' does not match {pkg_zip}")
 
         # Check preview file
         preview_file = os.path.join(PREVIEWS_DIR, safe_name, font_file)

@@ -15,6 +15,7 @@ import os
 import sys
 import json
 import zipfile
+import hashlib
 import urllib.request
 from datetime import datetime
 
@@ -66,6 +67,21 @@ def fetch_live_ratings(timeout=10):
     except Exception as e:
         print(f"Warning: Could not fetch live ratings ({e})", file=sys.stderr)
     return {}
+
+def add_to_zip(zipf, arcname, data):
+    """Adds a file with fixed metadata, so unchanged fonts give a byte-identical
+    zip (and the same hash) on every build and every machine."""
+    info = zipfile.ZipInfo(arcname.replace(os.sep, "/"), date_time=(2020, 1, 1, 0, 0, 0))
+    info.compress_type = zipfile.ZIP_DEFLATED
+    info.create_system = 3
+    info.external_attr = 0o644 << 16
+    zipf.writestr(info, data)
+
+
+def sha256_digest(path):
+    with open(path, "rb") as f:
+        return "sha256:" + hashlib.sha256(f.read()).hexdigest()
+
 
 def subset_font(src_path, dst_path):
     if not HAS_FONTTOOLS:
@@ -128,22 +144,26 @@ def main():
         pkg_zip_path = os.path.join(PACKAGES_DIR, pkg_zip_name)
         with zipfile.ZipFile(pkg_zip_path, "w", zipfile.ZIP_DEFLATED) as zipf:
             has_license = False
-            for root, _, files in os.walk(src_dir):
-                for file in files:
+            for root, dirs, files in os.walk(src_dir):
+                dirs.sort()
+                for file in sorted(files):
                     if file.lower().endswith(".png") and "preview" in file.lower():
                         continue
                     file_p = os.path.join(root, file)
                     arcname = os.path.relpath(file_p, src_dir)
-                    zipf.write(file_p, arcname)
+                    with open(file_p, "rb") as source:
+                        add_to_zip(zipf, arcname, source.read())
                     if file.lower().startswith("license") or file.lower().startswith("ofl"):
                         has_license = True
             
             # If font directory lacks explicit license file, embed standard OFL / Open License note
             if not has_license:
                 lic_text = f"{name} Font Family\nLicense: {entry.get('license', 'SIL Open Font License 1.1')}\nAuthor: {entry.get('author', 'Open Source Community')}\nSource: {entry.get('source_url', '')}\n"
-                zipf.writestr("LICENSE.txt", lic_text)
+                add_to_zip(zipf, "LICENSE.txt", lic_text)
 
         download_url = f"{BASE_PAGES_URL}/packages/{pkg_zip_name}"
+        digest = sha256_digest(pkg_zip_path)
+        size = os.path.getsize(pkg_zip_path)
 
         # 2. Subset Regular font file into previews/<safe_name>/<font_file>
         src_font_file = os.path.join(src_dir, font_file)
@@ -193,6 +213,8 @@ def main():
             "license_url": entry.get("license_url", ""),
             "source_url": entry.get("source_url", ""),
             "download_url": download_url,
+            "digest": digest,
+            "size": size,
             "preview_font_url": preview_font_url,
             "stars": entry.get("stars", 100),
             "stargazers_count": entry.get("stars", 100),
@@ -215,6 +237,8 @@ def main():
             "category": entry.get("category", "Serif"),
             "license": entry.get("license", "SIL Open Font License 1.1"),
             "download_url": download_url,
+            "digest": digest,
+            "size": size,
             "preview_font_url": preview_font_url,
             "stars": entry.get("stars", 100),
             "user_thumbs_up": up,
