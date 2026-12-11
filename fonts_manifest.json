@@ -260,7 +260,7 @@
     "owner": "jloutsch",
     "description": "Speed-reading font optimized for e-readers. Automatically bolds the initial letters of words to guide eye fixation.",
     "category": "Sans-Serif",
-    "license": "MIT License",
+    "license": "SIL Open Font License",
     "license_url": "https://openfontlicense.org",
     "source_url": "https://github.com/jloutsch/fast-fonts-for-kindle",
     "seed_dir": "Fast Sans"
@@ -274,7 +274,7 @@
     "owner": "jloutsch",
     "description": "Speed-reading font with centered dots between words for space-reading techniques and bold initial letters.",
     "category": "Sans-Serif",
-    "license": "MIT License",
+    "license": "SIL Open Font License",
     "license_url": "https://openfontlicense.org",
     "source_url": "https://github.com/jloutsch/fast-fonts-for-kindle",
     "seed_dir": "Fast Sans Dotted"
@@ -754,5 +754,47 @@
     "license_url": "https://openfontlicense.org",
     "source_url": "https://github.com/google/fonts/tree/main/ofl/thenautigal",
     "seed_dir": "The Nautigal"
+  },
+  {
+    "id": 900157,
+    "name": "Fast Atkinson",
+    "font_family": "Fast Atkinson Hyperlegible",
+    "font_file": "Fast_Atkinson_Regular.otf",
+    "author": "jloutsch",
+    "owner": "jloutsch",
+    "description": "Speed-reading take on Atkinson Hyperlegible, with bold initial letters and highly distinct character shapes.",
+    "category": "Sans-Serif",
+    "license": "SIL Open Font License",
+    "license_url": "https://openfontlicense.org",
+    "source_url": "https://github.com/jloutsch/fast-fonts-for-kindle",
+    "seed_dir": "Fast Atkinson"
+  },
+  {
+    "id": 900158,
+    "name": "Fast Atkinson Dotted",
+    "font_family": "Fast Atkinson Dotted",
+    "font_file": "Fast_Atkinson_Dotted_Regular.otf",
+    "author": "jloutsch",
+    "owner": "jloutsch",
+    "description": "Atkinson-based speed-reading font with centered dots between words and bold initial letters.",
+    "category": "Sans-Serif",
+    "license": "SIL Open Font License",
+    "license_url": "https://openfontlicense.org",
+    "source_url": "https://github.com/jloutsch/fast-fonts-for-kindle",
+    "seed_dir": "Fast Atkinson Dotted"
+  },
+  {
+    "id": 900159,
+    "name": "Fast OpenDyslexic",
+    "font_family": "Fast OpenDyslexic",
+    "font_file": "Fast_OpenDyslexic_Regular.otf",
+    "author": "jloutsch",
+    "owner": "jloutsch",
+    "description": "Speed-reading take on OpenDyslexic, pairing weighted letter bottoms with bold initial letters.",
+    "category": "Dyslexia",
+    "license": "SIL Open Font License",
+    "license_url": "https://openfontlicense.org",
+    "source_url": "https://github.com/jloutsch/fast-fonts-for-kindle",
+    "seed_dir": "Fast OpenDyslexic"
   }
 ]
