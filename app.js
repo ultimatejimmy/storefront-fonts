@@ -194,12 +194,21 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
+  // The filter buttons don't all correspond to a catalog category.
+  function matchesCategory(font, category) {
+    if (category === 'all') return true;
+    if (category === 'Dyslexia-Friendly') return font.category === 'Dyslexia';
+    // Speed-reading fonts are filed by letter style, so match the "Fast" families by name.
+    if (category === 'Speed-Reading') return font.name.startsWith('Fast ');
+    return font.category === category;
+  }
+
   // Render Font Cards
   function renderFonts() {
     if (!fontsGrid) return;
 
     let filtered = allFonts.filter(f => {
-      const matchCat = (currentCategory === 'all' || f.category === currentCategory);
+      const matchCat = matchesCategory(f, currentCategory);
       const matchSearch = !searchQuery ||
         f.name.toLowerCase().includes(searchQuery) ||
         (f.author && f.author.toLowerCase().includes(searchQuery)) ||
