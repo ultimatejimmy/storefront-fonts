@@ -83,6 +83,13 @@ def sha256_digest(path):
         return "sha256:" + hashlib.sha256(f.read()).hexdigest()
 
 
+def categories_of(entry):
+    """All of a font's categories, primary first. `category` stays a single string
+    because the KOReader plugin reads it that way."""
+    primary = entry.get("category", "Serif")
+    return list(dict.fromkeys([primary] + list(entry.get("categories") or [])))
+
+
 def subset_font(src_path, dst_path):
     if not HAS_FONTTOOLS:
         print("Warning: fonttools not installed; copying source font un-subsetted.")
@@ -209,6 +216,7 @@ def main():
             "owner": entry.get("owner", ""),
             "description": entry.get("description", ""),
             "category": entry.get("category", "Serif"),
+            "categories": categories_of(entry),
             "license": entry.get("license", "SIL Open Font License 1.1"),
             "license_url": entry.get("license_url", ""),
             "source_url": entry.get("source_url", ""),
@@ -235,6 +243,7 @@ def main():
             "owner": entry.get("owner", ""),
             "description": entry.get("description", ""),
             "category": entry.get("category", "Serif"),
+            "categories": categories_of(entry),
             "license": entry.get("license", "SIL Open Font License 1.1"),
             "download_url": download_url,
             "digest": digest,

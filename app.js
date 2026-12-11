@@ -197,10 +197,11 @@ document.addEventListener('DOMContentLoaded', () => {
   // The filter buttons don't all correspond to a catalog category.
   function matchesCategory(font, category) {
     if (category === 'all') return true;
-    if (category === 'Dyslexia-Friendly') return font.category === 'Dyslexia';
-    // Speed-reading fonts are filed by letter style, so match the "Fast" families by name.
-    if (category === 'Speed-Reading') return font.name.startsWith('Fast ');
-    return font.category === category;
+    const categories = [font.category, ...(font.categories || [])];
+    if (category === 'Dyslexia-Friendly') return categories.includes('Dyslexia');
+    // The "Fast" families count as speed-reading even without the tag.
+    if (category === 'Speed-Reading' && font.name.startsWith('Fast ')) return true;
+    return categories.includes(category);
   }
 
   // Render Font Cards
