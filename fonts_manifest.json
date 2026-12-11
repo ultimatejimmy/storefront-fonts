@@ -259,11 +259,15 @@
     "author": "jloutsch",
     "owner": "jloutsch",
     "description": "Speed-reading font optimized for e-readers. Automatically bolds the initial letters of words to guide eye fixation.",
-    "category": "Sans-Serif",
+    "category": "Speed-Reading",
     "license": "SIL Open Font License",
     "license_url": "https://openfontlicense.org",
     "source_url": "https://github.com/jloutsch/fast-fonts-for-kindle",
-    "seed_dir": "Fast Sans"
+    "seed_dir": "Fast Sans",
+    "categories": [
+      "Speed-Reading",
+      "Sans-Serif"
+    ]
   },
   {
     "id": 900120,
@@ -273,11 +277,15 @@
     "author": "jloutsch",
     "owner": "jloutsch",
     "description": "Speed-reading font with centered dots between words for space-reading techniques and bold initial letters.",
-    "category": "Sans-Serif",
+    "category": "Speed-Reading",
     "license": "SIL Open Font License",
     "license_url": "https://openfontlicense.org",
     "source_url": "https://github.com/jloutsch/fast-fonts-for-kindle",
-    "seed_dir": "Fast Sans Dotted"
+    "seed_dir": "Fast Sans Dotted",
+    "categories": [
+      "Speed-Reading",
+      "Sans-Serif"
+    ]
   },
   {
     "id": 900121,
@@ -287,11 +295,15 @@
     "author": "jloutsch",
     "owner": "jloutsch",
     "description": "Traditional serif speed-reading font with bold initial letters for comfortable long-form reading sessions.",
-    "category": "Serif",
+    "category": "Speed-Reading",
     "license": "MIT License",
     "license_url": "https://openfontlicense.org",
     "source_url": "https://github.com/jloutsch/fast-fonts-for-kindle",
-    "seed_dir": "Fast Serif"
+    "seed_dir": "Fast Serif",
+    "categories": [
+      "Speed-Reading",
+      "Serif"
+    ]
   },
   {
     "id": 900122,
@@ -763,11 +775,15 @@
     "author": "jloutsch",
     "owner": "jloutsch",
     "description": "Speed-reading take on Atkinson Hyperlegible, with bold initial letters and highly distinct character shapes.",
-    "category": "Sans-Serif",
+    "category": "Speed-Reading",
     "license": "SIL Open Font License",
     "license_url": "https://openfontlicense.org",
     "source_url": "https://github.com/jloutsch/fast-fonts-for-kindle",
-    "seed_dir": "Fast Atkinson"
+    "seed_dir": "Fast Atkinson",
+    "categories": [
+      "Speed-Reading",
+      "Sans-Serif"
+    ]
   },
   {
     "id": 900158,
@@ -777,11 +793,15 @@
     "author": "jloutsch",
     "owner": "jloutsch",
     "description": "Atkinson-based speed-reading font with centered dots between words and bold initial letters.",
-    "category": "Sans-Serif",
+    "category": "Speed-Reading",
     "license": "SIL Open Font License",
     "license_url": "https://openfontlicense.org",
     "source_url": "https://github.com/jloutsch/fast-fonts-for-kindle",
-    "seed_dir": "Fast Atkinson Dotted"
+    "seed_dir": "Fast Atkinson Dotted",
+    "categories": [
+      "Speed-Reading",
+      "Sans-Serif"
+    ]
   },
   {
     "id": 900159,
@@ -791,10 +811,14 @@
     "author": "jloutsch",
     "owner": "jloutsch",
     "description": "Speed-reading take on OpenDyslexic, pairing weighted letter bottoms with bold initial letters.",
-    "category": "Dyslexia",
+    "category": "Speed-Reading",
     "license": "SIL Open Font License",
     "license_url": "https://openfontlicense.org",
     "source_url": "https://github.com/jloutsch/fast-fonts-for-kindle",
-    "seed_dir": "Fast OpenDyslexic"
+    "seed_dir": "Fast OpenDyslexic",
+    "categories": [
+      "Speed-Reading",
+      "Dyslexia"
+    ]
   }
 ]

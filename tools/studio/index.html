@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fonts Studio — Storefront Fonts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="studio-body">
+
+  <header class="studio-header">
+    <div class="header-left">
+      <div class="brand">
+        <div class="brand-icon">Aa</div>
+        <div class="brand-text">
+          <h1>Fonts Studio</h1>
+          <span class="nav-badge" id="nav-fonts-count">0</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-center">
+      <div class="search-wrapper">
+        <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="catalog-search" class="search-input" placeholder="Search font name, author, category, ID..." autocomplete="off">
+        <kbd class="search-kbd">/</kbd>
+        <button id="clear-search-btn" class="clear-search-btn hidden" title="Clear search">✕</button>
+      </div>
+    </div>
+
+    <div class="header-right">
+      <div class="popover-anchor" id="stats-dropdown-wrap">
+        <button type="button" class="btn btn-secondary btn-header-pill" id="btn-stats-popover" title="Catalog stats & low-performing filter">
+          <span>Telemetry</span>
+          <span class="stats-pill-warning"><strong id="stat-low-performing-pill">0</strong> Low</span>
+        </button>
+        <div class="studio-popover hidden" id="stats-popover-menu">
+          <div class="popover-section-header">Catalog Telemetry</div>
+          <div class="stats-popover-grid">
+            <div class="stats-popover-row"><span>Total Fonts</span><strong id="stat-total">0</strong></div>
+            <div class="stats-popover-row"><span>Categories</span><strong id="stat-categories">0</strong></div>
+            <div class="stats-popover-row"><span>Total Downloads</span><strong id="stat-downloads">0</strong></div>
+          </div>
+          <div class="popover-divider"></div>
+          <button type="button" class="popover-item popover-item-warning" id="stat-low-performing-btn">
+            <span>Filter Low Performing (≤ 5 dl)</span>
+            <strong id="stat-low-performing">0</strong>
+          </button>
+        </div>
+      </div>
+
+      <div class="popover-anchor" id="sync-dropdown-wrap">
+        <div class="split-btn-group">
+          <button type="button" class="btn btn-secondary split-btn-main" id="btn-sync-all" title="Build packages/previews, verify, commit & push">Sync & Push</button>
+          <button type="button" class="btn btn-secondary split-btn-caret" id="btn-sync-menu-toggle" aria-label="More sync options">▾</button>
+        </div>
+        <div class="studio-popover hidden" id="sync-popover-menu">
+          <button type="button" class="popover-item" id="menu-build-verify">
+            <div class="popover-item-text">
+              <span class="popover-item-title">Rebuild & Verify Only</span>
+              <span class="popover-item-sub">Run build_fonts.py & verify_fonts_catalog.py</span>
+            </div>
+          </button>
+          <button type="button" class="popover-item" id="menu-sync-downloads">
+            <div class="popover-item-text">
+              <span class="popover-item-title">Sync Live Downloads</span>
+              <span class="popover-item-sub">Refresh metrics from Cloudflare worker</span>
+            </div>
+          </button>
+          <div class="popover-divider"></div>
+          <button type="button" class="popover-item" id="menu-backups">
+            <div class="popover-item-text">
+              <span class="popover-item-title">Backups & Snapshots</span>
+              <span class="popover-item-sub">Restore a previous fonts_manifest.json</span>
+            </div>
+          </button>
+        </div>
+      </div>
+
+      <button type="button" class="btn btn-primary" id="btn-add-font">+ Add Font</button>
+    </div>
+  </header>
+
+  <section class="toolbar">
+    <div class="category-pills" id="category-pills">
+      <button type="button" class="pill active" data-category="all">All</button>
+      <button type="button" class="pill" data-category="Serif">Serif</button>
+      <button type="button" class="pill" data-category="Sans-Serif">Sans-Serif</button>
+      <button type="button" class="pill" data-category="Display">Display</button>
+      <button type="button" class="pill" data-category="Dyslexia">Dyslexia</button>
+      <button type="button" class="pill" data-category="Slab Serif">Slab Serif</button>
+      <button type="button" class="pill" data-category="Speed-Reading">Speed-Reading</button>
+    </div>
+
+    <div class="toolbar-controls">
+      <label class="size-control" title="Adjust specimen preview size">
+        <span>Preview</span>
+        <input type="range" id="preview-size-slider" min="16" max="38" value="24">
+        <span id="preview-size-label">24px</span>
+      </label>
+
+      <select id="sort-select" class="select-input">
+        <option value="downloads_desc">Most Downloaded</option>
+        <option value="likes_desc">Most Liked</option>
+        <option value="name_asc">Name (A → Z)</option>
+        <option value="id_desc">Newest (ID)</option>
+      </select>
+    </div>
+  </section>
+
+  <div class="bulk-bar">
+    <button type="button" class="btn btn-secondary btn-xs" id="bulk-select-all">Select all shown</button>
+    <span id="bulk-count">0 selected</span>
+    <button type="button" class="btn btn-secondary btn-xs" id="bulk-clear" disabled>Clear</button>
+    <button type="button" class="btn btn-primary btn-xs" id="bulk-edit" disabled>Bulk edit</button>
+  </div>
+
+  <main class="catalog-grid" id="fonts-grid"></main>
+
+  <!-- Bulk Edit Modal -->
+  <div class="modal-backdrop hidden" id="bulk-modal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="bulk-title">Bulk Edit</h2>
+        <button type="button" class="btn-icon" id="bulk-close-btn">✕</button>
+      </div>
+      <form id="bulk-form" class="modal-body">
+        <p class="bulk-hint" id="bulk-names"></p>
+        <fieldset class="category-checks">
+          <legend>Add to categories</legend>
+          <div id="bulk-add-categories"></div>
+        </fieldset>
+        <fieldset class="category-checks">
+          <legend>Remove from categories</legend>
+          <div id="bulk-remove-categories"></div>
+        </fieldset>
+        <div class="form-grid">
+          <label class="form-field">
+            <span>Primary Category</span>
+            <select id="bulk-primary"></select>
+          </label>
+          <label class="form-field">
+            <span>License</span>
+            <input type="text" id="bulk-license" placeholder="No change">
+          </label>
+          <label class="form-field">
+            <span>Author</span>
+            <input type="text" id="bulk-author" placeholder="No change">
+          </label>
+          <label class="form-field">
+            <span>Owner / Foundry</span>
+            <input type="text" id="bulk-owner" placeholder="No change">
+          </label>
+        </div>
+        <div class="modal-footer">
+          <div class="modal-footer-right">
+            <button type="button" class="btn btn-secondary" id="bulk-cancel-btn">Cancel</button>
+            <button type="submit" class="btn btn-primary" id="bulk-save-btn">Apply & Rebuild</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Add / Edit Font Modal -->
+  <div class="modal-backdrop hidden" id="font-modal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="modal-title">Edit Font</h2>
+        <button type="button" class="btn-icon" id="modal-close-btn">✕</button>
+      </div>
+      <form id="font-form" class="modal-body">
+        <input type="hidden" id="field-id">
+
+        <div class="specimen-preview-box" id="modal-specimen-box">
+          <div class="specimen-toolbar">
+            <select id="modal-weight-select" class="select-input"></select>
+            <input type="text" id="modal-specimen-input" class="specimen-custom-input" value="The quick brown fox jumps over the lazy dog. 0123456789">
+          </div>
+          <div id="modal-specimen-render" class="specimen-render"></div>
+        </div>
+
+        <div class="form-grid">
+          <label class="form-field">
+            <span>Name *</span>
+            <input type="text" id="field-name" required>
+          </label>
+          <label class="form-field">
+            <span>Font Family</span>
+            <input type="text" id="field-family">
+          </label>
+          <label class="form-field">
+            <span>Primary Category</span>
+            <select id="field-category"></select>
+          </label>
+          <label class="form-field">
+            <span>Primary Preview File</span>
+            <input type="text" id="field-font-file" placeholder="Auto-detected Regular .ttf/.otf">
+          </label>
+          <label class="form-field">
+            <span>Author</span>
+            <input type="text" id="field-author">
+          </label>
+          <label class="form-field">
+            <span>Owner / Foundry</span>
+            <input type="text" id="field-owner" placeholder="google, community, etc.">
+          </label>
+          <fieldset class="category-checks full-width">
+            <legend>Also list under</legend>
+            <div id="field-categories"></div>
+          </fieldset>
+          <label class="form-field full-width">
+            <span>Description</span>
+            <textarea id="field-description" rows="2"></textarea>
+          </label>
+          <label class="form-field">
+            <span>License</span>
+            <input type="text" id="field-license" value="SIL Open Font License">
+          </label>
+          <label class="form-field">
+            <span>Source URL</span>
+            <input type="url" id="field-source-url">
+          </label>
+          <label class="form-field full-width">
+            <span>Upload Font Files (.ttf, .otf, .zip, OFL.txt)</span>
+            <input type="file" id="field-files" multiple accept=".ttf,.otf,.zip,.txt">
+          </label>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-danger hidden" id="btn-delete-font">Delete Font</button>
+          <div class="modal-footer-right">
+            <button type="button" class="btn btn-secondary" id="modal-cancel-btn">Cancel</button>
+            <button type="submit" class="btn btn-primary" id="modal-save-btn">Save & Rebuild</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Backups Modal -->
+  <div class="modal-backdrop hidden" id="backups-modal">
+    <div class="modal-card modal-sm">
+      <div class="modal-header">
+        <h2>Manifest Backups</h2>
+        <button type="button" class="btn-icon" id="backups-close-btn">✕</button>
+      </div>
+      <div class="modal-body" id="backups-list"></div>
+    </div>
+  </div>
+
+  <div class="progress-panel hidden" id="progress-panel" role="status">
+    <div class="progress-text">
+      <span id="progress-message">Saving...</span>
+      <span id="progress-elapsed">0s</span>
+    </div>
+    <progress id="progress-bar"></progress>
+  </div>
+
+  <div class="toast-container" id="toast-container"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

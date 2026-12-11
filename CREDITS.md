@@ -22,9 +22,9 @@ All fonts distributed in this catalog are licensed under approved open licenses 
 | **NV Newsreader** | nicoverbruggen | Serif | SIL Open Font License | [https://github.com/nicoverbruggen/nv-newsreader](https://github.com/nicoverbruggen/nv-newsreader) |
 | **Libre Baskerville** | impallari | Serif | SIL Open Font License | [https://fonts.google.com/specimen/Libre+Baskerville](https://fonts.google.com/specimen/Libre+Baskerville) |
 | **Merriweather Sans** | sorkintype | Sans-Serif | SIL Open Font License | [https://fonts.google.com/specimen/Merriweather+Sans](https://fonts.google.com/specimen/Merriweather+Sans) |
-| **Fast Sans** | jloutsch | Sans-Serif | SIL Open Font License | [https://github.com/jloutsch/fast-fonts-for-kindle](https://github.com/jloutsch/fast-fonts-for-kindle) |
-| **Fast Sans Dotted** | jloutsch | Sans-Serif | SIL Open Font License | [https://github.com/jloutsch/fast-fonts-for-kindle](https://github.com/jloutsch/fast-fonts-for-kindle) |
-| **Fast Serif** | jloutsch | Serif | MIT License | [https://github.com/jloutsch/fast-fonts-for-kindle](https://github.com/jloutsch/fast-fonts-for-kindle) |
+| **Fast Sans** | jloutsch | Speed-Reading | SIL Open Font License | [https://github.com/jloutsch/fast-fonts-for-kindle](https://github.com/jloutsch/fast-fonts-for-kindle) |
+| **Fast Sans Dotted** | jloutsch | Speed-Reading | SIL Open Font License | [https://github.com/jloutsch/fast-fonts-for-kindle](https://github.com/jloutsch/fast-fonts-for-kindle) |
+| **Fast Serif** | jloutsch | Speed-Reading | MIT License | [https://github.com/jloutsch/fast-fonts-for-kindle](https://github.com/jloutsch/fast-fonts-for-kindle) |
 | **EB Garamond** | Georg Duffner & Octavio Pardo | Serif | SIL Open Font License | [https://github.com/google/fonts/tree/main/ofl/ebgaramond](https://github.com/google/fonts/tree/main/ofl/ebgaramond) |
 | **Crimson Pro** | Jacques Le Bailly | Serif | SIL Open Font License | [https://github.com/google/fonts/tree/main/ofl/crimsonpro](https://github.com/google/fonts/tree/main/ofl/crimsonpro) |
 | **Vollkorn** | Friedrich Althausen | Serif | SIL Open Font License | [https://github.com/google/fonts/tree/main/ofl/vollkorn](https://github.com/google/fonts/tree/main/ofl/vollkorn) |
@@ -58,6 +58,6 @@ All fonts distributed in this catalog are licensed under approved open licenses 
 | **Jolly Lodger** | Stuart Sandler | Display | SIL Open Font License | [https://github.com/google/fonts/tree/main/ofl/jollylodger](https://github.com/google/fonts/tree/main/ofl/jollylodger) |
 | **Seaweed Script** | Soytutype Fonts | Display | SIL Open Font License | [https://github.com/google/fonts/tree/main/ofl/seaweedscript](https://github.com/google/fonts/tree/main/ofl/seaweedscript) |
 | **The Nautigal** | Robert Leuschke | Display | SIL Open Font License | [https://github.com/google/fonts/tree/main/ofl/thenautigal](https://github.com/google/fonts/tree/main/ofl/thenautigal) |
-| **Fast Atkinson** | jloutsch | Sans-Serif | SIL Open Font License | [https://github.com/jloutsch/fast-fonts-for-kindle](https://github.com/jloutsch/fast-fonts-for-kindle) |
-| **Fast Atkinson Dotted** | jloutsch | Sans-Serif | SIL Open Font License | [https://github.com/jloutsch/fast-fonts-for-kindle](https://github.com/jloutsch/fast-fonts-for-kindle) |
-| **Fast OpenDyslexic** | jloutsch | Dyslexia | SIL Open Font License | [https://github.com/jloutsch/fast-fonts-for-kindle](https://github.com/jloutsch/fast-fonts-for-kindle) |
+| **Fast Atkinson** | jloutsch | Speed-Reading | SIL Open Font License | [https://github.com/jloutsch/fast-fonts-for-kindle](https://github.com/jloutsch/fast-fonts-for-kindle) |
+| **Fast Atkinson Dotted** | jloutsch | Speed-Reading | SIL Open Font License | [https://github.com/jloutsch/fast-fonts-for-kindle](https://github.com/jloutsch/fast-fonts-for-kindle) |
+| **Fast OpenDyslexic** | jloutsch | Speed-Reading | SIL Open Font License | [https://github.com/jloutsch/fast-fonts-for-kindle](https://github.com/jloutsch/fast-fonts-for-kindle) |
