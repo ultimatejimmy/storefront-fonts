@@ -313,6 +313,47 @@ body {
   color: var(--tag-active-text);
 }
 
+/* Language / styles filter rows */
+.filter-row {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 0.6rem;
+}
+
+.filter-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  min-width: 5.2rem;
+}
+
+.font-feature-badges {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 0.5rem;
+}
+
+.font-badge.script {
+  background-color: rgba(37, 99, 235, 0.12);
+  color: var(--accent-blue, #2563eb);
+}
+
+.font-badge.variable {
+  background-color: rgba(217, 119, 6, 0.14);
+  color: #b45309;
+}
+
+.font-badge.styles {
+  background-color: transparent;
+  border: 1px solid var(--border-color);
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
 /* Font Cards Grid */
 .fonts-grid {
   display: grid;

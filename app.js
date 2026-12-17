@@ -1,6 +1,8 @@
 document.addEventListener('DOMContentLoaded', () => {
   let allFonts = [];
   let currentCategory = 'all';
+  let currentScript = 'all';
+  let currentStyle = 'all';
   let searchQuery = '';
   let currentSort = 'featured';
   let customSpecimenText = 'The quick brown fox jumps over the lazy dog.';
@@ -91,6 +93,21 @@ document.addEventListener('DOMContentLoaded', () => {
       renderFonts();
     });
   });
+
+  // Language support and styles-included filters
+  function bindSingleSelect(selector, attr, onChange) {
+    const buttons = document.querySelectorAll(selector);
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        onChange(btn.getAttribute(attr));
+        renderFonts();
+      });
+    });
+  }
+  bindSingleSelect('#script-filter .tag-btn', 'data-script', v => { currentScript = v; });
+  bindSingleSelect('#style-filter .tag-btn', 'data-style', v => { currentStyle = v; });
 
   // Search & Sort
   if (searchInput) {
@@ -204,17 +221,47 @@ document.addEventListener('DOMContentLoaded', () => {
     return categories.includes(category);
   }
 
+  const SCRIPT_LABELS = {
+    'latin-ext': 'Latin Ext',
+    cyrillic: 'Cyrillic',
+    greek: 'Greek',
+    vietnamese: 'Vietnamese',
+    devanagari: 'Devanagari'
+  };
+
+  function matchesScript(font, script) {
+    return script === 'all' || (font.scripts || []).includes(script);
+  }
+
+  function matchesStyle(font, style) {
+    const styles = font.styles || [];
+    if (style === 'all') return true;
+    if (style === 'full') return ['regular', 'bold', 'italic', 'bolditalic'].every(s => styles.includes(s));
+    // "Has italic" means a real italic file, not a synthesized slant.
+    if (style === 'italic') return styles.includes('italic');
+    return styles.includes(style);
+  }
+
+  function stylesSummary(font) {
+    const styles = font.styles || [];
+    if (['regular', 'bold', 'italic', 'bolditalic'].every(s => styles.includes(s))) return 'Full family';
+    const names = { regular: 'Regular', bold: 'Bold', italic: 'Italic', bolditalic: 'Bold Italic' };
+    return styles.map(s => names[s]).join(', ');
+  }
+
   // Render Font Cards
   function renderFonts() {
     if (!fontsGrid) return;
 
     let filtered = allFonts.filter(f => {
       const matchCat = matchesCategory(f, currentCategory);
+      const matchScript = matchesScript(f, currentScript);
+      const matchStyle = matchesStyle(f, currentStyle);
       const matchSearch = !searchQuery ||
         f.name.toLowerCase().includes(searchQuery) ||
         (f.author && f.author.toLowerCase().includes(searchQuery)) ||
         (f.description && f.description.toLowerCase().includes(searchQuery));
-      return matchCat && matchSearch;
+      return matchCat && matchScript && matchStyle && matchSearch;
     });
 
     filtered.sort((a, b) => {
@@ -261,6 +308,11 @@ document.addEventListener('DOMContentLoaded', () => {
                   <span class="font-badge">${escapeHtml(font.category)}</span>
                   <span class="font-badge license">${escapeHtml(licenseShort)}</span>
                 </div>
+              </div>
+              <div class="font-feature-badges">
+                ${(font.scripts || []).filter(s => SCRIPT_LABELS[s]).map(s => `<span class="font-badge script">${SCRIPT_LABELS[s]}</span>`).join('')}
+                ${font.variable ? '<span class="font-badge variable" title="Variable font: some readers may only use its default weight">Variable</span>' : ''}
+                <span class="font-badge styles" title="Styles included">${escapeHtml(stylesSummary(font))}</span>
               </div>
             </div>
 
