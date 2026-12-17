@@ -848,5 +848,33 @@
     "license_url": "https://openfontlicense.org",
     "source_url": "https://www.mobileread.com/forums/showthread.php?t=184056",
     "seed_dir": "ChareInk7SP"
+  },
+  {
+    "id": 900162,
+    "name": "Andika",
+    "font_family": "Andika",
+    "font_file": "Andika-Regular.ttf",
+    "author": "silnrsi",
+    "owner": "silnrsi",
+    "description": "Clear, simply designed sans-serif by SIL International with distinct letterforms, ideal for beginning readers; broad Latin and Cyrillic coverage.",
+    "category": "Sans-Serif",
+    "license": "SIL Open Font License",
+    "license_url": "https://openfontlicense.org",
+    "source_url": "https://software.sil.org/andika/",
+    "seed_dir": "Andika"
+  },
+  {
+    "id": 900163,
+    "name": "Fanwood Text",
+    "font_family": "Fanwood Text",
+    "font_file": "FanwoodText-Regular.otf",
+    "author": "Barry Schwartz",
+    "owner": "theleagueof",
+    "description": "Classic serif tuned by its designer for e-ink readability: slightly darker and lower contrast than Fanwood. Regular and Italic.",
+    "category": "Serif",
+    "license": "SIL Open Font License",
+    "license_url": "https://openfontlicense.org",
+    "source_url": "https://www.theleagueofmoveabletype.com/fanwood",
+    "seed_dir": "Fanwood Text"
   }
 ]
