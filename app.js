@@ -222,7 +222,11 @@ document.addEventListener('DOMContentLoaded', () => {
       if (currentSort === 'likes') return (b.user_thumbs_up || 0) - (a.user_thumbs_up || 0);
       if (currentSort === 'name-asc') return a.name.localeCompare(b.name);
       if (currentSort === 'author-asc') return (a.author || '').localeCompare(b.author || '');
-      return (b.stars || 0) - (a.stars || 0);
+      // Popular First: community rating (Wilson score), then downloads, then name.
+      // `stars` is a constant placeholder kept in the catalog for plugin compatibility.
+      return (b.wilson_score || 0) - (a.wilson_score || 0) ||
+        (b.downloads || 0) - (a.downloads || 0) ||
+        a.name.localeCompare(b.name);
     });
 
     if (filtered.length === 0) {
@@ -271,7 +275,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
           <div class="font-card-footer">
             <div class="font-stats">
-              <span>★ ${font.stars || 0}</span>
               ${font.downloads ? `<span>📥 ${formatNum(font.downloads)}</span>` : ''}
               ${font.user_thumbs_up ? `<span>👍 ${font.user_thumbs_up}</span>` : ''}
             </div>
