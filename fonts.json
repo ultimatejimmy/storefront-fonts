@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "previews_version": 1797042534,
+  "previews_version": 1797558206,
   "previews_bundle_url": "https://ultimatejimmy.github.io/storefront-fonts/previews/font_previews.zip",
-  "previews_bundle_size": 1995214,
-  "generated_at": "2026-12-11T20:28:54Z",
+  "previews_bundle_size": 1995110,
+  "generated_at": "2026-12-17T19:43:26Z",
   "total_fonts": 57,
   "fonts": [
     {
@@ -31,7 +31,7 @@
       "user_thumbs_up": 5,
       "user_thumbs_down": 1,
       "wilson_score": 0.4364905634363539,
-      "downloads": 63
+      "downloads": 85
     },
     {
       "id": 900102,
@@ -58,7 +58,7 @@
       "user_thumbs_up": 5,
       "user_thumbs_down": 0,
       "wilson_score": 0.565508505247919,
-      "downloads": 64
+      "downloads": 84
     },
     {
       "id": 900103,
@@ -85,7 +85,7 @@
       "user_thumbs_up": 2,
       "user_thumbs_down": 0,
       "wilson_score": 0.3423719528896193,
-      "downloads": 36
+      "downloads": 46
     },
     {
       "id": 900104,
@@ -112,7 +112,7 @@
       "user_thumbs_up": 2,
       "user_thumbs_down": 0,
       "wilson_score": 0.3423719528896193,
-      "downloads": 18
+      "downloads": 23
     },
     {
       "id": 900105,
@@ -139,7 +139,7 @@
       "user_thumbs_up": 3,
       "user_thumbs_down": 0,
       "wilson_score": 0.4384939195509822,
-      "downloads": 104
+      "downloads": 127
     },
     {
       "id": 900106,
@@ -166,7 +166,7 @@
       "user_thumbs_up": 2,
       "user_thumbs_down": 0,
       "wilson_score": 0.3423719528896193,
-      "downloads": 13
+      "downloads": 23
     },
     {
       "id": 900107,
@@ -193,7 +193,7 @@
       "user_thumbs_up": 3,
       "user_thumbs_down": 0,
       "wilson_score": 0.4384939195509822,
-      "downloads": 97
+      "downloads": 138
     },
     {
       "id": 900108,
@@ -220,7 +220,7 @@
       "user_thumbs_up": 4,
       "user_thumbs_down": 0,
       "wilson_score": 0.5100999795960008,
-      "downloads": 118
+      "downloads": 160
     },
     {
       "id": 900109,
@@ -247,7 +247,7 @@
       "user_thumbs_up": 3,
       "user_thumbs_down": 0,
       "wilson_score": 0.4384939195509822,
-      "downloads": 119
+      "downloads": 188
     },
     {
       "id": 900110,
@@ -274,7 +274,7 @@
       "user_thumbs_up": 2,
       "user_thumbs_down": 0,
       "wilson_score": 0.3423719528896193,
-      "downloads": 72
+      "downloads": 95
     },
     {
       "id": 900111,
@@ -301,7 +301,7 @@
       "user_thumbs_up": 3,
       "user_thumbs_down": 0,
       "wilson_score": 0.4384939195509822,
-      "downloads": 90
+      "downloads": 131
     },
     {
       "id": 900112,
@@ -320,15 +320,15 @@
       "license_url": "https://openfontlicense.org",
       "source_url": "https://software.sil.org/gentium/",
       "download_url": "https://ultimatejimmy.github.io/storefront-fonts/packages/Gentium-Plus.zip",
-      "digest": "sha256:990ac86a27c62165e75037382d0a558b4e126a9654d13e26ff83f362bf56c041",
-      "size": 1801932,
+      "digest": "sha256:50623ede8f0cdcee83fde0868c1e6dcb6e4c991f9181074a8a5c8c645a22f789",
+      "size": 2736163,
       "preview_font_url": "https://ultimatejimmy.github.io/storefront-fonts/previews/Gentium-Plus/GentiumBookPlus-Regular.ttf",
       "stars": 100,
       "stargazers_count": 100,
       "user_thumbs_up": 3,
       "user_thumbs_down": 0,
       "wilson_score": 0.4384939195509822,
-      "downloads": 45
+      "downloads": 66
     },
     {
       "id": 900113,
@@ -347,15 +347,15 @@
       "license_url": "https://openfontlicense.org",
       "source_url": "https://fonts.google.com/specimen/Lora",
       "download_url": "https://ultimatejimmy.github.io/storefront-fonts/packages/Lora.zip",
-      "digest": "sha256:68feee85fe14cd4e7de949fcc9f4988ba8851cc25603edd0e9bb86611550962b",
-      "size": 110176,
+      "digest": "sha256:ab3cc09081efaa63fdf1c35a8f35801743d515ecc84b36f3e3d42d235c802bf8",
+      "size": 228210,
       "preview_font_url": "https://ultimatejimmy.github.io/storefront-fonts/previews/Lora/Lora_Regular.ttf",
       "stars": 100,
       "stargazers_count": 100,
       "user_thumbs_up": 1,
       "user_thumbs_down": 0,
       "wilson_score": 0.20654329147389294,
-      "downloads": 42
+      "downloads": 53
     },
     {
       "id": 900114,
@@ -374,15 +374,15 @@
       "license_url": "https://openfontlicense.org",
       "source_url": "https://opendyslexic.org",
       "download_url": "https://ultimatejimmy.github.io/storefront-fonts/packages/OpenDyslexic.zip",
-      "digest": "sha256:75e348618377d16e7391ab186f6e38d6eec14f6871968b5e40bdd0e5c1acbefc",
-      "size": 387799,
+      "digest": "sha256:49fa920dc94451bbff3001a4e5b5339dd1e882308fb59834aac29c29b1055ecf",
+      "size": 535073,
       "preview_font_url": "https://ultimatejimmy.github.io/storefront-fonts/previews/OpenDyslexic/OpenDyslexic_Regular.otf",
       "stars": 100,
       "stargazers_count": 100,
       "user_thumbs_up": 3,
       "user_thumbs_down": 0,
       "wilson_score": 0.4384939195509822,
-      "downloads": 27
+      "downloads": 34
     },
     {
       "id": 900115,
@@ -409,7 +409,7 @@
       "user_thumbs_up": 5,
       "user_thumbs_down": 0,
       "wilson_score": 0.565508505247919,
-      "downloads": 77
+      "downloads": 94
     },
     {
       "id": 900116,
@@ -436,7 +436,7 @@
       "user_thumbs_up": 2,
       "user_thumbs_down": 0,
       "wilson_score": 0.3423719528896193,
-      "downloads": 16
+      "downloads": 24
     },
     {
       "id": 900117,
@@ -463,7 +463,7 @@
       "user_thumbs_up": 6,
       "user_thumbs_down": 0,
       "wilson_score": 0.6096569663469354,
-      "downloads": 46
+      "downloads": 55
     },
     {
       "id": 900118,
@@ -482,15 +482,15 @@
       "license_url": "https://openfontlicense.org",
       "source_url": "https://fonts.google.com/specimen/Merriweather+Sans",
       "download_url": "https://ultimatejimmy.github.io/storefront-fonts/packages/Merriweather-Sans.zip",
-      "digest": "sha256:cb8431e8cb63b8ed7f89cb24d3e3e5f5b6fe2e2775632dbeb17163a00402b657",
-      "size": 120064,
+      "digest": "sha256:02d4342e33082596c274b8e4826112eec5206590ec85fb39d1d584003dc99a6c",
+      "size": 237848,
       "preview_font_url": "https://ultimatejimmy.github.io/storefront-fonts/previews/Merriweather-Sans/MerriweatherSans-Regular.ttf",
       "stars": 100,
       "stargazers_count": 100,
       "user_thumbs_up": 1,
       "user_thumbs_down": 0,
       "wilson_score": 0.20654329147389294,
-      "downloads": 11
+      "downloads": 18
     },
     {
       "id": 900119,
@@ -510,15 +510,15 @@
       "license_url": "https://openfontlicense.org",
       "source_url": "https://github.com/jloutsch/fast-fonts-for-kindle",
       "download_url": "https://ultimatejimmy.github.io/storefront-fonts/packages/Fast-Sans.zip",
-      "digest": "sha256:aab80ffde739d64cb3ed98cd17262581ae3270f4c5c4989f23787f339c437061",
-      "size": 1826829,
+      "digest": "sha256:772d9848162921ae02f0759666ebb23f00ad4c7124d31cf184911c558ab530eb",
+      "size": 1830726,
       "preview_font_url": "https://ultimatejimmy.github.io/storefront-fonts/previews/Fast-Sans/Fast_Sans.otf",
       "stars": 100,
       "stargazers_count": 100,
-      "user_thumbs_up": 7,
+      "user_thumbs_up": 8,
       "user_thumbs_down": 0,
-      "wilson_score": 0.6456611570247934,
-      "downloads": 174
+      "wilson_score": 0.6755843804891231,
+      "downloads": 252
     },
     {
       "id": 900120,
@@ -538,15 +538,15 @@
       "license_url": "https://openfontlicense.org",
       "source_url": "https://github.com/jloutsch/fast-fonts-for-kindle",
       "download_url": "https://ultimatejimmy.github.io/storefront-fonts/packages/Fast-Sans-Dotted.zip",
-      "digest": "sha256:74dc2cb84108d25375704539523b5670de50a7c4bd5c8413214fa0b5be8de185",
-      "size": 1808188,
+      "digest": "sha256:07b3d6f6f2aaead97fad86898558ce88af8bb121f352a78fb5f97aab801ec1f5",
+      "size": 1810170,
       "preview_font_url": "https://ultimatejimmy.github.io/storefront-fonts/previews/Fast-Sans-Dotted/Fast_Sans_Dotted.otf",
       "stars": 100,
       "stargazers_count": 100,
       "user_thumbs_up": 3,
       "user_thumbs_down": 0,
       "wilson_score": 0.4384939195509822,
-      "downloads": 9
+      "downloads": 12
     },
     {
       "id": 900121,
@@ -566,15 +566,15 @@
       "license_url": "https://openfontlicense.org",
       "source_url": "https://github.com/jloutsch/fast-fonts-for-kindle",
       "download_url": "https://ultimatejimmy.github.io/storefront-fonts/packages/Fast-Serif.zip",
-      "digest": "sha256:e3f8e9524d89c29e9f58c538938615caed4d0d6bfe1a76a7c8c4967d3abd9dec",
-      "size": 1483261,
+      "digest": "sha256:02bdf3d9f1dfc7019ee7a94f28cd6af78ec5f4032be9498acb665465b7b035a8",
+      "size": 1483320,
       "preview_font_url": "https://ultimatejimmy.github.io/storefront-fonts/previews/Fast-Serif/Fast_Serif.otf",
       "stars": 100,
       "stargazers_count": 100,
       "user_thumbs_up": 4,
       "user_thumbs_down": 0,
       "wilson_score": 0.5100999795960008,
-      "downloads": 105
+      "downloads": 158
     },
     {
       "id": 900122,
@@ -593,8 +593,8 @@
       "license_url": "https://openfontlicense.org",
       "source_url": "https://github.com/google/fonts/tree/main/ofl/ebgaramond",
       "download_url": "https://ultimatejimmy.github.io/storefront-fonts/packages/EB-Garamond.zip",
-      "digest": "sha256:15163b97447b93bf17d781f6a01d52ae9a8a4f3d71cb7c7088aa4a1da943b2d4",
-      "size": 954223,
+      "digest": "sha256:58d725b3a0599284afaa5a0cd2c139ceb1723a1430f6bfcd5f012f28cd1751fb",
+      "size": 954382,
       "preview_font_url": "https://ultimatejimmy.github.io/storefront-fonts/previews/EB-Garamond/EBGaramond-Regular.ttf",
       "stars": 100,
       "stargazers_count": 100,
@@ -620,8 +620,8 @@
       "license_url": "https://openfontlicense.org",
       "source_url": "https://github.com/google/fonts/tree/main/ofl/crimsonpro",
       "download_url": "https://ultimatejimmy.github.io/storefront-fonts/packages/Crimson-Pro.zip",
-      "digest": "sha256:a2eb1ae4e238f24a3ff34f4c780925f4b6cb2fd9fa320c6d6cadcd06daa52a80",
-      "size": 203929,
+      "digest": "sha256:42b35b6ffefc9c707d09fd90f0c9299c486bbf46cb43f6c6a57f59d601fa9662",
+      "size": 203965,
       "preview_font_url": "https://ultimatejimmy.github.io/storefront-fonts/previews/Crimson-Pro/CrimsonPro-Regular.ttf",
       "stars": 100,
       "stargazers_count": 100,
@@ -647,15 +647,15 @@
       "license_url": "https://openfontlicense.org",
       "source_url": "https://github.com/google/fonts/tree/main/ofl/vollkorn",
       "download_url": "https://ultimatejimmy.github.io/storefront-fonts/packages/Vollkorn.zip",
-      "digest": "sha256:c1734d36caf19e050094e07850b6083412f009bfe55d666b9ce2cd04041a5fa7",
-      "size": 605353,
+      "digest": "sha256:16ed6b3c36f536d052d1bd1b90662873dc320f90d6e1a8dfdf5d7bc3dc401716",
+      "size": 605407,
       "preview_font_url": "https://ultimatejimmy.github.io/storefront-fonts/previews/Vollkorn/Vollkorn-Regular.ttf",
       "stars": 100,
       "stargazers_count": 100,
       "user_thumbs_up": 3,
       "user_thumbs_down": 0,
       "wilson_score": 0.4384939195509822,
-      "downloads": 86
+      "downloads": 117
     },
     {
       "id": 900125,
@@ -674,15 +674,15 @@
       "license_url": "https://openfontlicense.org",
       "source_url": "https://github.com/google/fonts/tree/main/ofl/alegreya",
       "download_url": "https://ultimatejimmy.github.io/storefront-fonts/packages/Alegreya.zip",
-      "digest": "sha256:5d80e9606f6aec11e3d06e4f9f20d3879a2cec619243f26ba099da668d00ea69",
-      "size": 524014,
+      "digest": "sha256:79404c613315c025e2a366b5a563c3464a6ac715c574d4a45fca8c8d4a841d69",
+      "size": 524047,
       "preview_font_url": "https://ultimatejimmy.github.io/storefront-fonts/previews/Alegreya/Alegreya-Regular.ttf",
       "stars": 100,
       "stargazers_count": 100,
       "user_thumbs_up": 1,
       "user_thumbs_down": 0,
       "wilson_score": 0.20654329147389294,
-      "downloads": 48
+      "downloads": 58
     },
     {
       "id": 900126,
@@ -709,7 +709,7 @@
       "user_thumbs_up": 1,
       "user_thumbs_down": 0,
       "wilson_score": 0.20654329147389294,
-      "downloads": 115
+      "downloads": 172
     },
     {
       "id": 900127,
@@ -728,15 +728,15 @@
       "license_url": "https://openfontlicense.org",
       "source_url": "https://github.com/google/fonts/tree/main/ofl/gelasio",
       "download_url": "https://ultimatejimmy.github.io/storefront-fonts/packages/Gelasio.zip",
-      "digest": "sha256:6ae1ecd865d66b4dc884c6bbdca20f1b6183a178675f8f616045af8ecbb59575",
-      "size": 238002,
+      "digest": "sha256:30764df18ed635167cc14d7fd0dc9defd6adb11a3d8ecd26ce9f8a3918afaf5b",
+      "size": 238112,
       "preview_font_url": "https://ultimatejimmy.github.io/storefront-fonts/previews/Gelasio/Gelasio-Regular.ttf",
       "stars": 100,
       "stargazers_count": 100,
       "user_thumbs_up": 1,
       "user_thumbs_down": 0,
       "wilson_score": 0.20654329147389294,
-      "downloads": 48
+      "downloads": 65
     },
     {
       "id": 900128,
@@ -755,15 +755,15 @@
       "license_url": "https://openfontlicense.org",
       "source_url": "https://github.com/google/fonts/tree/main/ofl/ibarrarealnova",
       "download_url": "https://ultimatejimmy.github.io/storefront-fonts/packages/Ibarra-Real-Nova.zip",
-      "digest": "sha256:6f85bad5fc17b5dcc92b716361fb73147ace7490cdbcfa1cffa7961f1ac4ea1b",
-      "size": 160233,
+      "digest": "sha256:331e4ecf3ebd8e5949b705252d90b3d02393b63ce34aa90b449ad8d4b0b4d35c",
+      "size": 160289,
       "preview_font_url": "https://ultimatejimmy.github.io/storefront-fonts/previews/Ibarra-Real-Nova/IbarraRealNova-Regular.ttf",
       "stars": 100,
       "stargazers_count": 100,
       "user_thumbs_up": 1,
       "user_thumbs_down": 0,
       "wilson_score": 0.20654329147389294,
-      "downloads": 33
+      "downloads": 44
     },
     {
       "id": 900129,
@@ -782,15 +782,15 @@
       "license_url": "https://openfontlicense.org",
       "source_url": "https://github.com/google/fonts/tree/main/ofl/shantellsans",
       "download_url": "https://ultimatejimmy.github.io/storefront-fonts/packages/Shantell-Sans.zip",
-      "digest": "sha256:dbf2d0af04592e4bc047a0962f77936cd6b439588203a6c3e8c33315c04026df",
-      "size": 1678394,
+      "digest": "sha256:e3fb6a3601dbaf4aa41c47edcd062d36e0361fd655893b3aae4db9e37f9e6b37",
+      "size": 1678493,
       "preview_font_url": "https://ultimatejimmy.github.io/storefront-fonts/previews/Shantell-Sans/ShantellSans-Regular.ttf",
       "stars": 100,
       "stargazers_count": 100,
       "user_thumbs_up": 2,
       "user_thumbs_down": 0,
       "wilson_score": 0.3423719528896193,
-      "downloads": 53
+      "downloads": 70
     },
     {
       "id": 900130,
@@ -809,8 +809,8 @@
       "license_url": "https://openfontlicense.org",
       "source_url": "https://github.com/google/fonts/tree/main/ofl/caveat",
       "download_url": "https://ultimatejimmy.github.io/storefront-fonts/packages/Caveat.zip",
-      "digest": "sha256:1ab4f9afc18354036a51750a4f4cce146ed4fde807cf7f71c70098ee22b7989c",
-      "size": 279329,
+      "digest": "sha256:79f146f8dff2c37da9bad9e5b9b8892ee4a7cd50c4218730329efb4614f0d8d9",
+      "size": 279318,
       "preview_font_url": "https://ultimatejimmy.github.io/storefront-fonts/previews/Caveat/Caveat-Regular.ttf",
       "stars": 100,
       "stargazers_count": 100,
@@ -844,7 +844,7 @@
       "user_thumbs_up": 1,
       "user_thumbs_down": 0,
       "wilson_score": 0.20654329147389294,
-      "downloads": 66
+      "downloads": 90
     },
     {
       "id": 900132,
@@ -871,7 +871,7 @@
       "user_thumbs_up": 1,
       "user_thumbs_down": 0,
       "wilson_score": 0.20654329147389294,
-      "downloads": 52
+      "downloads": 65
     },
     {
       "id": 900133,
@@ -890,15 +890,15 @@
       "license_url": "https://openfontlicense.org",
       "source_url": "https://github.com/google/fonts/tree/main/ofl/fredoka",
       "download_url": "https://ultimatejimmy.github.io/storefront-fonts/packages/Fredoka.zip",
-      "digest": "sha256:1582d605ff68cd275203611fd36d66b81a2325f16ec63d927726c52b50782183",
-      "size": 121845,
+      "digest": "sha256:51c0e2cfa0f3c3d8d9afa475209e614524e150b273d851310ebde991a1c992f3",
+      "size": 121813,
       "preview_font_url": "https://ultimatejimmy.github.io/storefront-fonts/previews/Fredoka/Fredoka-Regular.ttf",
       "stars": 100,
       "stargazers_count": 100,
       "user_thumbs_up": 2,
       "user_thumbs_down": 0,
       "wilson_score": 0.3423719528896193,
-      "downloads": 90
+      "downloads": 120
     },
     {
       "id": 900134,
@@ -917,15 +917,15 @@
       "license_url": "https://openfontlicense.org",
       "source_url": "https://github.com/google/fonts/tree/main/ofl/fraunces",
       "download_url": "https://ultimatejimmy.github.io/storefront-fonts/packages/Fraunces.zip",
-      "digest": "sha256:3ce80e4fd02c92dfb507556137fde20d8ac86dc2dfd65a0939dd90ef602ff316",
-      "size": 187094,
+      "digest": "sha256:8d8472bbb7851f610b8957ffdd51683364d6bae22cc42bb7728ad6bf39e3e73d",
+      "size": 187140,
       "preview_font_url": "https://ultimatejimmy.github.io/storefront-fonts/previews/Fraunces/Fraunces-Regular.ttf",
       "stars": 100,
       "stargazers_count": 100,
       "user_thumbs_up": 1,
       "user_thumbs_down": 0,
       "wilson_score": 0.20654329147389294,
-      "downloads": 49
+      "downloads": 70
     },
     {
       "id": 900135,
@@ -952,7 +952,7 @@
       "user_thumbs_up": 1,
       "user_thumbs_down": 0,
       "wilson_score": 0.20654329147389294,
-      "downloads": 82
+      "downloads": 98
     },
     {
       "id": 900137,
@@ -971,15 +971,15 @@
       "license_url": "https://openfontlicense.org",
       "source_url": "https://github.com/google/fonts/tree/main/ofl/cinzel",
       "download_url": "https://ultimatejimmy.github.io/storefront-fonts/packages/Cinzel.zip",
-      "digest": "sha256:aa1a5d3f879f0db97feb8145ff5e6380dda82d6af14985777c1efe34de0d392b",
-      "size": 76327,
+      "digest": "sha256:05cded2019630a426e47f7315538f307755848b0d17a52e4cbc9a5012c75dd3c",
+      "size": 76312,
       "preview_font_url": "https://ultimatejimmy.github.io/storefront-fonts/previews/Cinzel/Cinzel-Regular.ttf",
       "stars": 100,
       "stargazers_count": 100,
       "user_thumbs_up": 1,
       "user_thumbs_down": 0,
       "wilson_score": 0.20654329147389294,
-      "downloads": 44
+      "downloads": 55
     },
     {
       "id": 900138,
@@ -1006,7 +1006,7 @@
       "user_thumbs_up": 1,
       "user_thumbs_down": 0,
       "wilson_score": 0.20654329147389294,
-      "downloads": 59
+      "downloads": 66
     },
     {
       "id": 900139,
@@ -1033,7 +1033,7 @@
       "user_thumbs_up": 1,
       "user_thumbs_down": 0,
       "wilson_score": 0.20654329147389294,
-      "downloads": 26
+      "downloads": 33
     },
     {
       "id": 900140,
@@ -1060,7 +1060,7 @@
       "user_thumbs_up": 1,
       "user_thumbs_down": 0,
       "wilson_score": 0.20654329147389294,
-      "downloads": 23
+      "downloads": 28
     },
     {
       "id": 900141,
@@ -1087,7 +1087,7 @@
       "user_thumbs_up": 1,
       "user_thumbs_down": 0,
       "wilson_score": 0.20654329147389294,
-      "downloads": 25
+      "downloads": 27
     },
     {
       "id": 900142,
@@ -1114,7 +1114,7 @@
       "user_thumbs_up": 1,
       "user_thumbs_down": 0,
       "wilson_score": 0.20654329147389294,
-      "downloads": 40
+      "downloads": 45
     },
     {
       "id": 900143,
@@ -1141,7 +1141,7 @@
       "user_thumbs_up": 2,
       "user_thumbs_down": 0,
       "wilson_score": 0.3423719528896193,
-      "downloads": 70
+      "downloads": 80
     },
     {
       "id": 900145,
@@ -1168,7 +1168,7 @@
       "user_thumbs_up": 2,
       "user_thumbs_down": 0,
       "wilson_score": 0.3423719528896193,
-      "downloads": 60
+      "downloads": 69
     },
     {
       "id": 900146,
@@ -1195,7 +1195,7 @@
       "user_thumbs_up": 2,
       "user_thumbs_down": 0,
       "wilson_score": 0.3423719528896193,
-      "downloads": 46
+      "downloads": 58
     },
     {
       "id": 900147,
@@ -1222,7 +1222,7 @@
       "user_thumbs_up": 2,
       "user_thumbs_down": 0,
       "wilson_score": 0.3423719528896193,
-      "downloads": 90
+      "downloads": 110
     },
     {
       "id": 900148,
@@ -1249,7 +1249,7 @@
       "user_thumbs_up": 1,
       "user_thumbs_down": 0,
       "wilson_score": 0.20654329147389294,
-      "downloads": 40
+      "downloads": 49
     },
     {
       "id": 900149,
@@ -1276,7 +1276,7 @@
       "user_thumbs_up": 2,
       "user_thumbs_down": 0,
       "wilson_score": 0.3423719528896193,
-      "downloads": 51
+      "downloads": 60
     },
     {
       "id": 900150,
@@ -1303,7 +1303,7 @@
       "user_thumbs_up": 2,
       "user_thumbs_down": 0,
       "wilson_score": 0.3423719528896193,
-      "downloads": 51
+      "downloads": 56
     },
     {
       "id": 900151,
@@ -1330,7 +1330,7 @@
       "user_thumbs_up": 1,
       "user_thumbs_down": 0,
       "wilson_score": 0.20654329147389294,
-      "downloads": 28
+      "downloads": 33
     },
     {
       "id": 900152,
@@ -1357,7 +1357,7 @@
       "user_thumbs_up": 2,
       "user_thumbs_down": 0,
       "wilson_score": 0.3423719528896193,
-      "downloads": 26
+      "downloads": 30
     },
     {
       "id": 900153,
@@ -1376,15 +1376,15 @@
       "license_url": "https://openfontlicense.org",
       "source_url": "https://github.com/google/fonts/tree/main/ofl/grenzegotisch",
       "download_url": "https://ultimatejimmy.github.io/storefront-fonts/packages/Grenze-Gotisch.zip",
-      "digest": "sha256:992dde7095cd32d9ffab9ad8098f0d17187cd4a45c3f5bb7cbb5f197b16e9346",
-      "size": 97555,
+      "digest": "sha256:45cafae58b10c1617bc61aa108b8b44a47b68b1190ff5725f28f70da7e6a4100",
+      "size": 97573,
       "preview_font_url": "https://ultimatejimmy.github.io/storefront-fonts/previews/Grenze-Gotisch/GrenzeGotisch-Regular.ttf",
       "stars": 100,
       "stargazers_count": 100,
       "user_thumbs_up": 2,
       "user_thumbs_down": 0,
       "wilson_score": 0.3423719528896193,
-      "downloads": 47
+      "downloads": 56
     },
     {
       "id": 900154,
@@ -1411,7 +1411,7 @@
       "user_thumbs_up": 1,
       "user_thumbs_down": 0,
       "wilson_score": 0.20654329147389294,
-      "downloads": 20
+      "downloads": 24
     },
     {
       "id": 900155,
@@ -1438,7 +1438,7 @@
       "user_thumbs_up": 1,
       "user_thumbs_down": 0,
       "wilson_score": 0.20654329147389294,
-      "downloads": 46
+      "downloads": 58
     },
     {
       "id": 900156,
@@ -1465,7 +1465,7 @@
       "user_thumbs_up": 1,
       "user_thumbs_down": 0,
       "wilson_score": 0.20654329147389294,
-      "downloads": 31
+      "downloads": 32
     },
     {
       "id": 900157,
@@ -1493,7 +1493,7 @@
       "user_thumbs_up": 0,
       "user_thumbs_down": 0,
       "wilson_score": 0.0,
-      "downloads": 1
+      "downloads": 22
     },
     {
       "id": 900158,
@@ -1521,7 +1521,7 @@
       "user_thumbs_up": 0,
       "user_thumbs_down": 0,
       "wilson_score": 0.0,
-      "downloads": 0
+      "downloads": 8
     },
     {
       "id": 900159,
@@ -1549,7 +1549,7 @@
       "user_thumbs_up": 0,
       "user_thumbs_down": 0,
       "wilson_score": 0.0,
-      "downloads": 0
+      "downloads": 15
     }
   ]
 }
