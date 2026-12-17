@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "previews_version": 1797559725,
+  "previews_version": 1797560130,
   "previews_bundle_url": "https://ultimatejimmy.github.io/storefront-fonts/previews/font_previews.zip",
-  "previews_bundle_size": 2010616,
-  "generated_at": "2026-12-17T20:08:45Z",
-  "total_fonts": 58,
+  "previews_bundle_size": 2030964,
+  "generated_at": "2026-12-17T20:15:30Z",
+  "total_fonts": 59,
   "fonts": [
     {
       "id": 900101,
@@ -1571,6 +1571,33 @@
       "digest": "sha256:f441d9890dfde3facaab81b6854e2f80fe9e9468736b0ff94b356d2e88572fa2",
       "size": 277834,
       "preview_font_url": "https://ultimatejimmy.github.io/storefront-fonts/previews/Annapurna-SIL/AnnapurnaSIL-Regular.ttf",
+      "stars": 100,
+      "stargazers_count": 100,
+      "user_thumbs_up": 0,
+      "user_thumbs_down": 0,
+      "wilson_score": 0.0,
+      "downloads": 0
+    },
+    {
+      "id": 900161,
+      "repo_id": 900161,
+      "name": "ChareInk7SP",
+      "font_family": "ChareInk7SP",
+      "font_file": "ChareInk7SP-Regular.ttf",
+      "author": "JSWolf (based on Charis SIL by SIL Global)",
+      "owner": "JSWolf",
+      "description": "Charis SIL 7 tuned for e-ink readers: tighter word spacing and adjusted line-height metrics, with full Latin and Cyrillic coverage.",
+      "category": "Serif",
+      "categories": [
+        "Serif"
+      ],
+      "license": "SIL Open Font License",
+      "license_url": "https://openfontlicense.org",
+      "source_url": "https://www.mobileread.com/forums/showthread.php?t=184056",
+      "download_url": "https://ultimatejimmy.github.io/storefront-fonts/packages/ChareInk7SP.zip",
+      "digest": "sha256:519bcd990391aeae2f0e05ede60e5a08c7cbae5bbe7964c67885da8c97c9a861",
+      "size": 1871203,
+      "preview_font_url": "https://ultimatejimmy.github.io/storefront-fonts/previews/ChareInk7SP/ChareInk7SP-Regular.ttf",
       "stars": 100,
       "stargazers_count": 100,
       "user_thumbs_up": 0,
