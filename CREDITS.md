@@ -61,3 +61,4 @@ All fonts distributed in this catalog are licensed under approved open licenses 
 | **Fast Atkinson** | jloutsch | Speed-Reading | SIL Open Font License | [https://github.com/jloutsch/fast-fonts-for-kindle](https://github.com/jloutsch/fast-fonts-for-kindle) |
 | **Fast Atkinson Dotted** | jloutsch | Speed-Reading | SIL Open Font License | [https://github.com/jloutsch/fast-fonts-for-kindle](https://github.com/jloutsch/fast-fonts-for-kindle) |
 | **Fast OpenDyslexic** | jloutsch | Speed-Reading | SIL Open Font License | [https://github.com/jloutsch/fast-fonts-for-kindle](https://github.com/jloutsch/fast-fonts-for-kindle) |
+| **Annapurna SIL** | silnrsi | Sans-Serif | SIL Open Font License | [https://software.sil.org/annapurna/](https://software.sil.org/annapurna/) |

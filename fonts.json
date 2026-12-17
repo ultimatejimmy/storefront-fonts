@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "previews_version": 1797558206,
+  "previews_version": 1797559725,
   "previews_bundle_url": "https://ultimatejimmy.github.io/storefront-fonts/previews/font_previews.zip",
-  "previews_bundle_size": 1995110,
-  "generated_at": "2026-12-17T19:43:26Z",
-  "total_fonts": 57,
+  "previews_bundle_size": 2010616,
+  "generated_at": "2026-12-17T20:08:45Z",
+  "total_fonts": 58,
   "fonts": [
     {
       "id": 900101,
@@ -112,7 +112,7 @@
       "user_thumbs_up": 2,
       "user_thumbs_down": 0,
       "wilson_score": 0.3423719528896193,
-      "downloads": 23
+      "downloads": 24
     },
     {
       "id": 900105,
@@ -409,7 +409,7 @@
       "user_thumbs_up": 5,
       "user_thumbs_down": 0,
       "wilson_score": 0.565508505247919,
-      "downloads": 94
+      "downloads": 96
     },
     {
       "id": 900116,
@@ -518,7 +518,7 @@
       "user_thumbs_up": 8,
       "user_thumbs_down": 0,
       "wilson_score": 0.6755843804891231,
-      "downloads": 252
+      "downloads": 253
     },
     {
       "id": 900120,
@@ -655,7 +655,7 @@
       "user_thumbs_up": 3,
       "user_thumbs_down": 0,
       "wilson_score": 0.4384939195509822,
-      "downloads": 117
+      "downloads": 118
     },
     {
       "id": 900125,
@@ -790,7 +790,7 @@
       "user_thumbs_up": 2,
       "user_thumbs_down": 0,
       "wilson_score": 0.3423719528896193,
-      "downloads": 70
+      "downloads": 71
     },
     {
       "id": 900130,
@@ -871,7 +871,7 @@
       "user_thumbs_up": 1,
       "user_thumbs_down": 0,
       "wilson_score": 0.20654329147389294,
-      "downloads": 65
+      "downloads": 66
     },
     {
       "id": 900133,
@@ -898,7 +898,7 @@
       "user_thumbs_up": 2,
       "user_thumbs_down": 0,
       "wilson_score": 0.3423719528896193,
-      "downloads": 120
+      "downloads": 121
     },
     {
       "id": 900134,
@@ -1550,6 +1550,33 @@
       "user_thumbs_down": 0,
       "wilson_score": 0.0,
       "downloads": 15
+    },
+    {
+      "id": 900160,
+      "repo_id": 900160,
+      "name": "Annapurna SIL",
+      "font_family": "Annapurna SIL",
+      "font_file": "AnnapurnaSIL-Regular.ttf",
+      "author": "silnrsi",
+      "owner": "silnrsi",
+      "description": "Sans-serif font by SIL International for Devanagari (Hindi, Nepali, Marathi) with matching Latin glyphs for mixed-language text.",
+      "category": "Sans-Serif",
+      "categories": [
+        "Sans-Serif"
+      ],
+      "license": "SIL Open Font License",
+      "license_url": "https://openfontlicense.org",
+      "source_url": "https://software.sil.org/annapurna/",
+      "download_url": "https://ultimatejimmy.github.io/storefront-fonts/packages/Annapurna-SIL.zip",
+      "digest": "sha256:f441d9890dfde3facaab81b6854e2f80fe9e9468736b0ff94b356d2e88572fa2",
+      "size": 277834,
+      "preview_font_url": "https://ultimatejimmy.github.io/storefront-fonts/previews/Annapurna-SIL/AnnapurnaSIL-Regular.ttf",
+      "stars": 100,
+      "stargazers_count": 100,
+      "user_thumbs_up": 0,
+      "user_thumbs_down": 0,
+      "wilson_score": 0.0,
+      "downloads": 0
     }
   ]
 }

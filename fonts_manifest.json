@@ -820,5 +820,19 @@
       "Speed-Reading",
       "Dyslexia"
     ]
+  },
+  {
+    "id": 900160,
+    "name": "Annapurna SIL",
+    "font_family": "Annapurna SIL",
+    "font_file": "AnnapurnaSIL-Regular.ttf",
+    "author": "silnrsi",
+    "owner": "silnrsi",
+    "description": "Sans-serif font by SIL International for Devanagari (Hindi, Nepali, Marathi) with matching Latin glyphs for mixed-language text.",
+    "category": "Sans-Serif",
+    "license": "SIL Open Font License",
+    "license_url": "https://openfontlicense.org",
+    "source_url": "https://software.sil.org/annapurna/",
+    "seed_dir": "Annapurna SIL"
   }
 ]
