@@ -834,5 +834,19 @@
     "license_url": "https://openfontlicense.org",
     "source_url": "https://software.sil.org/annapurna/",
     "seed_dir": "Annapurna SIL"
+  },
+  {
+    "id": 900161,
+    "name": "ChareInk7SP",
+    "font_family": "ChareInk7SP",
+    "font_file": "ChareInk7SP-Regular.ttf",
+    "author": "JSWolf (based on Charis SIL by SIL Global)",
+    "owner": "JSWolf",
+    "description": "Charis SIL 7 tuned for e-ink readers: tighter word spacing and adjusted line-height metrics, with full Latin and Cyrillic coverage.",
+    "category": "Serif",
+    "license": "SIL Open Font License",
+    "license_url": "https://openfontlicense.org",
+    "source_url": "https://www.mobileread.com/forums/showthread.php?t=184056",
+    "seed_dir": "ChareInk7SP"
   }
 ]
