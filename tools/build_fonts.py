@@ -21,9 +21,12 @@ from datetime import datetime
 
 try:
     import fontTools.subset
+    from fontTools.ttLib import TTFont
     HAS_FONTTOOLS = True
+    HAS_TTLIB = True
 except ImportError:
     HAS_FONTTOOLS = False
+    HAS_TTLIB = False
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MANIFEST_FILE = os.path.join(REPO_ROOT, "fonts_manifest.json")
@@ -107,6 +110,68 @@ def subset_font(src_path, dst_path):
     subsetter.populate(unicodes=SUBSET_UNICODES)
     subsetter.subset(font)
     fontTools.subset.save_font(font, dst_path, options)
+
+# Script coverage is measured from the font's own character map, so it can't go
+# stale as fonts are added. A script counts as supported at SCRIPT_THRESHOLD of
+# its basic letters; the plugin and gallery filter on these ids.
+SCRIPT_RANGES = {
+    "latin": [(0x41, 0x5A), (0x61, 0x7A), (0xC0, 0xD6), (0xD8, 0xF6), (0xF8, 0xFF)],
+    "latin-ext": [(0x100, 0x17F)],
+    "vietnamese": [(0x1EA0, 0x1EF9)],
+    "cyrillic": [(0x401, 0x401), (0x410, 0x44F), (0x451, 0x451)],
+    "greek": [(0x391, 0x3A1), (0x3A3, 0x3A9), (0x3B1, 0x3C9)],
+    "devanagari": [(0x905, 0x939)],
+}
+SCRIPT_THRESHOLD = 0.9
+STYLE_ORDER = ["regular", "bold", "italic", "bolditalic"]
+
+
+def detect_scripts(font_path):
+    if not HAS_TTLIB:
+        return []
+    try:
+        cmap = TTFont(font_path, lazy=True).getBestCmap() or {}
+    except Exception as e:
+        print(f"  Warning: could not read {font_path} ({e})", file=sys.stderr)
+        return []
+    found = []
+    for script, ranges in SCRIPT_RANGES.items():
+        total = sum(hi - lo + 1 for lo, hi in ranges)
+        have = sum(1 for lo, hi in ranges for c in range(lo, hi + 1) if c in cmap)
+        if have / total >= SCRIPT_THRESHOLD:
+            found.append(script)
+    return found
+
+
+def detect_styles(src_dir):
+    """Which of regular/bold/italic/bolditalic the family ships, plus whether any
+    file is a variable font with a weight axis (KOReader may only use its default
+    weight)."""
+    styles, variable = set(), False
+    if not HAS_TTLIB:
+        return [], False
+    for name in sorted(os.listdir(src_dir)):
+        if not name.lower().endswith((".ttf", ".otf")):
+            continue
+        try:
+            font = TTFont(os.path.join(src_dir, name), lazy=True)
+            os2, head = font["OS/2"], font["head"]
+        except Exception as e:
+            print(f"  Warning: could not read {name} ({e})", file=sys.stderr)
+            continue
+        italic = bool(os2.fsSelection & 1) or bool(head.macStyle & 2)
+        bold = bool(os2.fsSelection & 32) or bool(head.macStyle & 1) or os2.usWeightClass >= 700
+        wght = [a for a in font["fvar"].axes if a.axisTag == "wght"] if "fvar" in font else []
+        if wght:
+            # One variable file covers the whole weight range of its slant.
+            variable = True
+            if wght[0].minValue < 700 <= wght[0].maxValue:
+                styles.add("italic" if italic else "regular")
+                styles.add("bolditalic" if italic else "bold")
+                continue
+        styles.add(("bold" if bold else "") + ("italic" if italic else "") or "regular")
+    return [s for s in STYLE_ORDER if s in styles], variable
+
 
 def main():
     print("=== KOReader Storefront Fonts Builder ===")
@@ -199,6 +264,9 @@ def main():
             print(f"  Warning: regular font file not found for {name} ({src_font_file})", file=sys.stderr)
             preview_font_url = ""
 
+        scripts = detect_scripts(src_font_file) if os.path.exists(src_font_file) else []
+        styles, variable = detect_styles(src_dir)
+
         # Live ratings
         r = ratings_map.get(str(font_id)) or ratings_map.get(font_id) or ratings_map.get(name.lower()) or {}
         up = int(r.get("up", 0))
@@ -230,6 +298,9 @@ def main():
             "user_thumbs_down": down,
             "wilson_score": wilson,
             "downloads": downloads,
+            "scripts": scripts,
+            "styles": styles,
+            "variable": variable,
         }
         full_catalog.append(full_item)
 
@@ -254,6 +325,9 @@ def main():
             "user_thumbs_down": down,
             "wilson_score": wilson,
             "downloads": downloads,
+            "scripts": scripts,
+            "styles": styles,
+            "variable": variable,
         }
         lite_catalog.append(lite_item)
 
